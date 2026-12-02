@@ -16,5 +16,11 @@ if 5 > 2:
 def my_function(n):
     print(f"Hello from my_function with argument: {n}");
 
+    # print without a new line
+    # Note: to print multiple words on the same line, use end=" " in the print statement
+
+    print("Hello",end=" ");
+    print ("World")
+
 my_function("Python is awesome !");
 # passing arguments to the function

@@ -41,10 +41,9 @@ Python Statement
 - In a programming language, these programming instructions are called statements.
 - In Python, a statement usually ends when the line ends don't need to use a semicolon (;)
 
-
 **About Python:**
 
-Python is  a popular programming language. It was created by **Guido van Rossum**, and released in **1991**.
+Python is a popular programming language. It was created by **Guido van Rossum**, and released in **1991**.
 
 Why Python: Python can be treated in a procedural way, an object-oriented way or a functional way.
 
@@ -78,7 +77,7 @@ to check the installed python version in a local device, → [python —-version
 
 to run file from the terminal (dedicated folder path): python/py hello_python.py
 
-# define function: 
+# define function:
 
 def my_function():
 
@@ -88,8 +87,34 @@ my_funcion();
 
 # import any function from the file:
 
-# from <filename [without extension] import <functionName> > i.e. from hello_python import my_function or * (all)
+# from <filename [without extension] import <functionName> > i.e. from hello_python import my_function or \* (all)
 
 - while running that file, a new folder is created named as [__pycache__]
 
 PVM (Python Virtual Machine) - software that runs a continuous loop, execute the file
+
+Module is a already written file code by others and to use it we need to import it ..
+
+Data Types: Data types are the types of the data that can be stored in a variable.
+
+### Immutable and Mutable Data Types
+
+- Immutable Data Types
+  - String
+  - Integer
+  - Bytes
+  - Boolean
+  - Tuple
+  - Floating-Point Numbers
+- Mutable Data Types
+  - List
+  - Dictionary
+  - Set
+  - Array
+  - User-defined Class
+
+Immutable cannot be changed after creation, whereas the mutableis changed after creation.
+
+![Immutable data types creation in memory slot (RAM)](../assets/immutable%20indepth.png)
+
+Here you can see that, the x value is 10, and y is assigned to the x, whereas later on the value of x is assigned to 15, as in the memory new memory reference is assigned to the variables with new value while the output of both the variables x and y are different, x = 15, and y = 10, as y is pointing the same memory reference created on x = 10 value..

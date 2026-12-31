@@ -29,14 +29,48 @@ Bracket Types:
 # 1. Immutable Data Types: Integer, String, Floating Point Numbers, Boolean, Tuple, Frozen Set, Bytes,
 # 2. Mutable Data Types: List, Set, Dictionary, Array, ByteArray, User Defined classes
 
+import math as m
+import random as r
+
 def main():
     userName = "John the don";
     userAge = 20;
     userHeight = 5.7;
     canDrive = True;
     myList = [1,2,3,['a','b','c']];
+    print (len(myList))
+    myTuple = (1,2,3,4,5)
+    print (myTuple[3])
 
-    print (myList[3][2]);
+    myDict= {'id': 1, 'name': 'John', 'age': 20}
 
+    print (myList[3][2])
+    print (myDict['name'])
+
+    userInput = eval(input("Enter the first number: "))
+    userInput2 = eval(input("Enter the second number: "))
+
+    print (f"Sum of {userInput} and {userInput2} is: {userInput + userInput2}");
+
+    print(r.random())
+    print (r.choice(['a','b','c','d','e']))
+    print(m.pi)
+    print(m.sqrt(16))
+
+    # len() function returns the number of items in an object.
+    print(len(userName))
+
+    print (userName[0])
+
+    # reverse the string using slicing
+    print (userName[::-1])
+
+    # raise an error because String is immutable data type
+    # userName [0] = 'K'
+    # print(userName)
+
+    print (userName[1:3])
+    # shows all the attributes and methods of the object
+    print (dir(userName))
 
 main();
